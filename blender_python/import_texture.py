@@ -4,9 +4,9 @@
 * Reference from: ChatGPT-4.5
 
 Info:
-    * Author: Medaka.VFX@gmail.com
-    * Created: 2025-09-25
-    * Updated: 2025-09-25
+    * Author: medaka.vfx@gmail.com
+    * Updated: 2025-09-25 [Tatsuya Yamagishi]
+    * Created: 2025-09-25 [Tatsuya Yamagishi]
     * Client Tool: Blender 4.5.2 LTS
     * Coding : Python 3.11.x & Blender Python API 4.5.2
 """
