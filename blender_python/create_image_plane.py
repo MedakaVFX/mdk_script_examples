@@ -16,7 +16,7 @@ import bpy
 def create_image_plane(filepath: str):
     """Import a texture file into Blender.
 
-    Reference From: Chat GPT-4
+    * Reference From: Chat GPT-4
 
     Args:
         filepath (str): The path to the texture file.
@@ -32,6 +32,31 @@ def create_image_plane(filepath: str):
 
     # 名前をつける
     _ref_obj.name = pathlib.Path(filepath).stem
+
+
+
+# def create_image_plane(filepath: str):
+#     """Import a texture file into Blender.
+
+#     * Reference From: Chat GPT-4
+#     * ビューポートに合わせる
+
+#     Args:
+#         filepath (str): The path to the texture file.
+#     """
+
+#     # コンテキストが 3D View じゃない と動かないので、3D View を探してオーバーライドする
+#     for area in bpy.context.window.screen.areas:
+#         if area.type == 'VIEW_3D':
+#             override = bpy.context.copy()
+#             override['area'] = area
+#             override['region'] = area.regions[-1]  # 最後の region は WINDOW 領域
+#             bpy.ops.object.load_reference_image(override, filepath=filepath)
+#             ref_obj = bpy.context.active_object
+#             ref_obj.name = pathlib.Path(filepath).stem
+#             return ref_obj
+
+#     raise RuntimeError("VIEW_3D エリアが見つかりませんでした")
 
 
 if __name__ == "__main__":
